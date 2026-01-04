@@ -1,0 +1,9 @@
+a =  23
+aa = 435
+harry = 34
+sameer = 24
+_sameer = 34
+# @sameer =56 invalid
+# 5sameer = 54 invalid
+# s@meer = 53 invalid
+s_ameer = 52
